@@ -1,0 +1,4 @@
+interface:
+  display_name: "SVG城市生活绘本视频"
+  short_description: "把SRT制作成有生活场景与艺术感的SVG叙事视频，确认风格与样片后导出成片"
+  default_prompt: "使用 $srt-svg-storyvideo，将这份SRT制作成城市生活绘本风格的视频，在关键画面和动画样片阶段让我确认。"
